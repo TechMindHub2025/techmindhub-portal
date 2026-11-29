@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-29",
+  "delivery": "Cloudflare R2 tmh-assets/posts/; lossless WebP card and infographic; JPEG 95 4:4:4 OG",
+  "assets": [
+    {
+      "filename": "libtt-pytorch-jax-tenstorrent-runtime-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/libtt-pytorch-jax-tenstorrent-runtime-card-web-v1.webp",
+      "bytes": 322282,
+      "width": 800,
+      "height": 450,
+      "sha256": "8ecb4173fd4ca056e8b4ff4e03d4ab23d3d93db4cb4efb99110bea8f91c7429a"
+    },
+    {
+      "filename": "libtt-pytorch-jax-tenstorrent-runtime-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/libtt-pytorch-jax-tenstorrent-runtime-infographic-web-v1.webp",
+      "bytes": 1256110,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "2645eb7d8496c3503478215141278a01925d0f438c109d326a4341359b792434"
+    },
+    {
+      "filename": "libtt-pytorch-jax-tenstorrent-runtime-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/libtt-pytorch-jax-tenstorrent-runtime-og-web-v1.jpg",
+      "bytes": 250599,
+      "width": 1200,
+      "height": 630,
+      "sha256": "6cb418808519025fb9111e552ca04d7887140b784394227bf2e86b8ab5d37f77"
+    },
+    {
+      "filename": "coordroute-shared-ai-compute-budget-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/coordroute-shared-ai-compute-budget-card-web-v1.webp",
+      "bytes": 384344,
+      "width": 800,
+      "height": 450,
+      "sha256": "db4036a35f5abd3ab6c5724aa1ed4aaff40d1b18aa7d0281e2a02d3d8c240db8"
+    },
+    {
+      "filename": "coordroute-shared-ai-compute-budget-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/coordroute-shared-ai-compute-budget-infographic-web-v1.webp",
+      "bytes": 1575958,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "4320d682692c39edb7d070307c614a3f4309d3880f0d6f11ecb58a1bdecf7a16"
+    },
+    {
+      "filename": "coordroute-shared-ai-compute-budget-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/coordroute-shared-ai-compute-budget-og-web-v1.jpg",
+      "bytes": 324311,
+      "width": 1200,
+      "height": 630,
+      "sha256": "d9656b1d0705d8d6131d153583bea70ec750f43621be590ed58a85411ce78276"
+    },
+    {
+      "filename": "alphafold3-cross-platform-reproducibility-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/alphafold3-cross-platform-reproducibility-card-web-v1.webp",
+      "bytes": 296612,
+      "width": 800,
+      "height": 450,
+      "sha256": "ddce01df85449ec46239b394d0aa217958acbe697311209a638f3975bbdcd776"
+    },
+    {
+      "filename": "alphafold3-cross-platform-reproducibility-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/alphafold3-cross-platform-reproducibility-infographic-web-v1.webp",
+      "bytes": 1178822,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "ca340f856ce1acde9a6865ad9b9695547354311bf4d40be481e8c0938827319f"
+    },
+    {
+      "filename": "alphafold3-cross-platform-reproducibility-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/alphafold3-cross-platform-reproducibility-og-web-v1.jpg",
+      "bytes": 225770,
+      "width": 1200,
+      "height": 630,
+      "sha256": "355d114b7d34f6684d9390466e56bb7265e1ed6d6e8a6434cb8ca54b6c493b9f"
+    },
+    {
+      "filename": "next-manip-on-demand-agent-policy-robotics-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/next-manip-on-demand-agent-policy-robotics-card-web-v1.webp",
+      "bytes": 339502,
+      "width": 800,
+      "height": 450,
+      "sha256": "6ff82d6431b808149077c8ac3017fce2f25c96b5a458a2d1c9953be9215f8c79"
+    },
+    {
+      "filename": "next-manip-on-demand-agent-policy-robotics-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/next-manip-on-demand-agent-policy-robotics-infographic-web-v1.webp",
+      "bytes": 1367860,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "6518965dcf8b2cbe0692d475022caccfd9fd0909e049d8f3d65c26fddc0cacbf"
+    },
+    {
+      "filename": "next-manip-on-demand-agent-policy-robotics-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/next-manip-on-demand-agent-policy-robotics-og-web-v1.jpg",
+      "bytes": 270050,
+      "width": 1200,
+      "height": 630,
+      "sha256": "51ab3cee896dcfaa9035570bf1e0767216860f683d3f11c1d447a58b167d71ee"
+    },
+    {
+      "filename": "poisoning-self-evolving-agent-security-policies-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/poisoning-self-evolving-agent-security-policies-card-web-v1.webp",
+      "bytes": 399742,
+      "width": 800,
+      "height": 450,
+      "sha256": "abfe3f0c703063d71baeaf49f2f11b89b2f1e55201881b0bba6e42c1a2fef23b"
+    },
+    {
+      "filename": "poisoning-self-evolving-agent-security-policies-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/poisoning-self-evolving-agent-security-policies-infographic-web-v1.webp",
+      "bytes": 2020714,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "178b13d310d87e9da6152964313eb46223c7fa8e6ab904d8752aad7b759e869e"
+    },
+    {
+      "filename": "poisoning-self-evolving-agent-security-policies-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/poisoning-self-evolving-agent-security-policies-og-web-v1.jpg",
+      "bytes": 369550,
+      "width": 1200,
+      "height": 630,
+      "sha256": "27da6be2802557c1400c88082a8032e340c7d2f46a36917b053277470d4c2a40"
+    },
+    {
+      "filename": "ai-task-complexity-entry-level-hiring-survey-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/ai-task-complexity-entry-level-hiring-survey-card-web-v1.webp",
+      "bytes": 312258,
+      "width": 800,
+      "height": 450,
+      "sha256": "b1095b7f422f0c797db916b2186283808eeb30439fd524bddbafaadd5278f8c6"
+    },
+    {
+      "filename": "ai-task-complexity-entry-level-hiring-survey-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/ai-task-complexity-entry-level-hiring-survey-infographic-web-v1.webp",
+      "bytes": 1258166,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "533912cf274d9cfb10b62deeeecf7612e6b4bc2db174de1f96d39fec3a86cc34"
+    },
+    {
+      "filename": "ai-task-complexity-entry-level-hiring-survey-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/ai-task-complexity-entry-level-hiring-survey-og-web-v1.jpg",
+      "bytes": 226662,
+      "width": 1200,
+      "height": 630,
+      "sha256": "7ee7950ff56e3414d27f97c009ab9d05098123b5e1ed3161341523a7ac504953"
+    }
+  ]
+}
