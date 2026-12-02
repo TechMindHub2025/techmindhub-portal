@@ -1,0 +1,248 @@
+{
+  "date": "2026-12-02",
+  "delivery": "Cloudflare R2 tmh-assets/posts/; lossless WebP card and infographic; JPEG 95 4:4:4 OG",
+  "assets": [
+    {
+      "filename": "hut8-energized-power-ai-buildout-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/hut8-energized-power-ai-buildout-card-web-v1.webp",
+      "bytes": 461154,
+      "width": 800,
+      "height": 450,
+      "sha256": "e648df241540460b6db52b6c24bcc12e0b0a9e15689f7db349595d0225deb650"
+    },
+    {
+      "filename": "hut8-energized-power-ai-buildout-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/hut8-energized-power-ai-buildout-og-web-v1.jpg",
+      "bytes": 448046,
+      "width": 1200,
+      "height": 630,
+      "sha256": "7c61876434fcd4a48e35ed40bf108bd97f0770bba7221931a77893d9ecad1d66"
+    },
+    {
+      "filename": "hut8-energized-power-ai-buildout-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/hut8-energized-power-ai-buildout-infographic-web-v1.webp",
+      "bytes": 1637934,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "a92fbfe2eda0372dd700d74dda2bece8093c2938221ef784368bbb776e4f378a"
+    },
+    {
+      "filename": "robosimready-physical-digital-twins-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/robosimready-physical-digital-twins-card-web-v1.webp",
+      "bytes": 326294,
+      "width": 800,
+      "height": 450,
+      "sha256": "f81c7b47a8201cf7beb9e85e0b26558990265448e46473eed173c0688ae890e6"
+    },
+    {
+      "filename": "robosimready-physical-digital-twins-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/robosimready-physical-digital-twins-og-web-v1.jpg",
+      "bytes": 264886,
+      "width": 1200,
+      "height": 630,
+      "sha256": "cde9125700a173c72269763461f97f87d858b7947cb33f05b550f783263f73de"
+    },
+    {
+      "filename": "robosimready-physical-digital-twins-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/robosimready-physical-digital-twins-infographic-web-v1.webp",
+      "bytes": 1172546,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "779df03e2eec63449f2b34b69c8c7706f4f0b77a00015ed8c23ce484b6ceb395"
+    },
+    {
+      "filename": "aws-nitro-v7-c9gn-networking-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/aws-nitro-v7-c9gn-networking-card-web-v1.webp",
+      "bytes": 356870,
+      "width": 800,
+      "height": 450,
+      "sha256": "42d4a0b802727f54dd09a7868ac1c00b0d9d2eae5eccfe941e4e431e8ce0c93a"
+    },
+    {
+      "filename": "aws-nitro-v7-c9gn-networking-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/aws-nitro-v7-c9gn-networking-og-web-v1.jpg",
+      "bytes": 314205,
+      "width": 1200,
+      "height": 630,
+      "sha256": "1276e2652bc0bf39fe208e363230a840ae11614757d57cf6bc70c5256cfcd43e"
+    },
+    {
+      "filename": "aws-nitro-v7-c9gn-networking-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/aws-nitro-v7-c9gn-networking-infographic-web-v1.webp",
+      "bytes": 1536932,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "8b1c8db3983ee76690105ad380174c4a9f9d4c96db305476a4d6100fa13117ea"
+    },
+    {
+      "filename": "gigaevo-robotics-failed-rollouts-skills-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/gigaevo-robotics-failed-rollouts-skills-card-web-v1.webp",
+      "bytes": 362808,
+      "width": 800,
+      "height": 450,
+      "sha256": "d3f8254ca27cc1d96f4c8e9bf4eebfc23e6fceb835fe2e2374d4f4b57e876405"
+    },
+    {
+      "filename": "gigaevo-robotics-failed-rollouts-skills-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/gigaevo-robotics-failed-rollouts-skills-og-web-v1.jpg",
+      "bytes": 295956,
+      "width": 1200,
+      "height": 630,
+      "sha256": "233bc6d56859a956bcb15fb6d39f521236c09c3966e4cbea895e0a192dd98e27"
+    },
+    {
+      "filename": "gigaevo-robotics-failed-rollouts-skills-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/gigaevo-robotics-failed-rollouts-skills-infographic-web-v1.webp",
+      "bytes": 1425418,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "b7ef8e740f75c01d978c0c72f2d513fc4f6beddcfa83cfad0dbcbc530f57b54d"
+    },
+    {
+      "filename": "contract-shielding-agent-communication-budget-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/contract-shielding-agent-communication-budget-card-web-v1.webp",
+      "bytes": 387668,
+      "width": 800,
+      "height": 450,
+      "sha256": "fe9369aedb32a7b7c976767daa9a5ecf100dfe80cc1a454804224bc262872b20"
+    },
+    {
+      "filename": "contract-shielding-agent-communication-budget-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/contract-shielding-agent-communication-budget-og-web-v1.jpg",
+      "bytes": 325073,
+      "width": 1200,
+      "height": 630,
+      "sha256": "ebf337559232c08d350da65d09ffb9b71d248c9aa4f590d112ad3d28232c41c2"
+    },
+    {
+      "filename": "contract-shielding-agent-communication-budget-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/contract-shielding-agent-communication-budget-infographic-web-v1.webp",
+      "bytes": 1493826,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "7bf662b7467fbdcf89bef7af8bf639228b71acce6c455b363e452e1807a57131"
+    },
+    {
+      "filename": "nvidia-ai-hardware-manufacturing-chain-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/nvidia-ai-hardware-manufacturing-chain-card-web-v1.webp",
+      "bytes": 383020,
+      "width": 800,
+      "height": 450,
+      "sha256": "e4053cad3db65fb1f1e3ab9fcf88867773b791a09aecfc0d67c4c2b34320865a"
+    },
+    {
+      "filename": "nvidia-ai-hardware-manufacturing-chain-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/nvidia-ai-hardware-manufacturing-chain-og-web-v1.jpg",
+      "bytes": 359885,
+      "width": 1200,
+      "height": 630,
+      "sha256": "e117b8784fbd34c9ca997b952d0c1ab88c1b3e130a9113bbe7e61c56cd8dec70"
+    },
+    {
+      "filename": "nvidia-ai-hardware-manufacturing-chain-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/nvidia-ai-hardware-manufacturing-chain-infographic-web-v1.webp",
+      "bytes": 1620954,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "4083559d98b7cc2b3af0f05443b19021d9489a773bd42ef8027ba353eda782e4"
+    }
+  ],
+  "originals": [
+    {
+      "filename": "hut8-energized-power-ai-buildout-card-original-v1.png",
+      "url": null,
+      "bytes": 2613634,
+      "width": 1672,
+      "height": 941,
+      "sha256": "fcef8df853e25db25bd57029155e7109c64ca197d8d3713be421c0483d54a272"
+    },
+    {
+      "filename": "hut8-energized-power-ai-buildout-infographic-original-v1.png",
+      "url": null,
+      "bytes": 2253673,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "154915d7bc73c04fc11d9f1d4fefa5e08c877bcb6dd9ba70e2650adda99529f4"
+    },
+    {
+      "filename": "robosimready-physical-digital-twins-card-original-v1.png",
+      "url": null,
+      "bytes": 1761134,
+      "width": 1672,
+      "height": 941,
+      "sha256": "52a3089a7bfb33bd65d964f9f7b74e0670b3622428ac626404a6fe1fbebd73d7"
+    },
+    {
+      "filename": "robosimready-physical-digital-twins-infographic-original-v1.png",
+      "url": null,
+      "bytes": 1684510,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "f4f5a4a588ce849b4c03c62e04dd51562f532563eae62a78607888e1fcf9633e"
+    },
+    {
+      "filename": "aws-nitro-v7-c9gn-networking-card-original-v1.png",
+      "url": null,
+      "bytes": 1929520,
+      "width": 1672,
+      "height": 941,
+      "sha256": "b72152d1a0f405d6874335634b67b719bc6408066b395fdd8e7e82ac3d5b47f1"
+    },
+    {
+      "filename": "aws-nitro-v7-c9gn-networking-infographic-original-v1.png",
+      "url": null,
+      "bytes": 2096021,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "a7dd7e418bd86974ba9c53dc562c3c8a23654a7af4aa92738fcfad43b91daeef"
+    },
+    {
+      "filename": "gigaevo-robotics-failed-rollouts-skills-card-original-v1.png",
+      "url": null,
+      "bytes": 2006045,
+      "width": 1672,
+      "height": 941,
+      "sha256": "201a990949f1395ad2dd573b9ba9f6a69cf37d60214aff0e3550a1de245d7ed4"
+    },
+    {
+      "filename": "gigaevo-robotics-failed-rollouts-skills-infographic-original-v1.png",
+      "url": null,
+      "bytes": 2004963,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "f3a19b7bbd113a234bb4fadbb8c8317480a4af919481794dd80c94798006bd34"
+    },
+    {
+      "filename": "contract-shielding-agent-communication-budget-card-original-v1.png",
+      "url": null,
+      "bytes": 2345039,
+      "width": 1672,
+      "height": 941,
+      "sha256": "051bbbc05f03c1ac8e16518207847da6ff558ec379f0fbd6bcffbc7e1eb10e09"
+    },
+    {
+      "filename": "contract-shielding-agent-communication-budget-infographic-original-v1.png",
+      "url": null,
+      "bytes": 2061173,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "0e9f9b3161c0fab559270d2282a9f03f54894281d9fd4be2b37df564837df5cf"
+    },
+    {
+      "filename": "nvidia-ai-hardware-manufacturing-chain-card-original-v1.png",
+      "url": null,
+      "bytes": 2220289,
+      "width": 1672,
+      "height": 941,
+      "sha256": "40a3326c3be0081d581d6d8b7155ea0f7f80feef53ffdaed2df9efee15751f38"
+    },
+    {
+      "filename": "nvidia-ai-hardware-manufacturing-chain-infographic-original-v1.png",
+      "url": null,
+      "bytes": 2251131,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "df57713948267618395ac4ff0b6f4d1442bc20554c8ac30ea15c3ee3fef9b2b2"
+    }
+  ]
+}
