@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "delivery": "Cloudflare R2 tmh-assets/posts/; 800px lossless WebP cards, native lossless WebP infographics, JPEG 95 4:4:4 OG",
+  "assets": [
+    {
+      "filename": "aws-greenlight-deterministic-agent-policy-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/aws-greenlight-deterministic-agent-policy-card-web-v1.webp",
+      "bytes": 452630,
+      "width": 800,
+      "height": 450,
+      "sha256": "f96ccd65fd83a962d26d3de481e391257c96859a8016fced5c79df2285c5a9cb"
+    },
+    {
+      "filename": "aws-greenlight-deterministic-agent-policy-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/aws-greenlight-deterministic-agent-policy-infographic-web-v1.webp",
+      "bytes": 1999264,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "7d819356547e96ff9fffa4caaea50851eb326c33f521d728c80ac1fafc721d3d"
+    },
+    {
+      "filename": "aws-greenlight-deterministic-agent-policy-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/aws-greenlight-deterministic-agent-policy-og-web-v1.jpg",
+      "bytes": 442641,
+      "width": 1200,
+      "height": 630,
+      "sha256": "22829928139a2c40e20cadc6863e554aa27453f8329019e991b8f0a9419f451a"
+    },
+    {
+      "filename": "coreweave-data-center-community-commitments-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/coreweave-data-center-community-commitments-card-web-v1.webp",
+      "bytes": 582196,
+      "width": 800,
+      "height": 450,
+      "sha256": "9d80f2f6497d11e90b09c08aa65dc18e731be6c64699b7d58582045d43b7e9ff"
+    },
+    {
+      "filename": "coreweave-data-center-community-commitments-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/coreweave-data-center-community-commitments-infographic-web-v1.webp",
+      "bytes": 1684592,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "3927b762c99ca561c67aef710ee63a333bda92ef6d58277484024396c0fdad9b"
+    },
+    {
+      "filename": "coreweave-data-center-community-commitments-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/coreweave-data-center-community-commitments-og-web-v1.jpg",
+      "bytes": 651588,
+      "width": 1200,
+      "height": 630,
+      "sha256": "8161bda4f7579e72750a23a4c588ae98b04571c834476b45041a4f2034ce1ef6"
+    },
+    {
+      "filename": "iii-v-silicon-nitride-quantum-photonics-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/iii-v-silicon-nitride-quantum-photonics-card-web-v1.webp",
+      "bytes": 340906,
+      "width": 800,
+      "height": 450,
+      "sha256": "d450ecb3f377bc2fe9a37d04a89055097de9890d7e372f73aa6fe9e9a8edccad"
+    },
+    {
+      "filename": "iii-v-silicon-nitride-quantum-photonics-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/iii-v-silicon-nitride-quantum-photonics-infographic-web-v1.webp",
+      "bytes": 1448748,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "eb6b4653c1fd74fb0b1806b1de857c2ba369d3b1984ae2383ece69c07c1eea31"
+    },
+    {
+      "filename": "iii-v-silicon-nitride-quantum-photonics-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/iii-v-silicon-nitride-quantum-photonics-og-web-v1.jpg",
+      "bytes": 269874,
+      "width": 1200,
+      "height": 630,
+      "sha256": "a6969ee52dd120a53d53a1e35e3b5720ce014d4e6220f255651087f79bda2be0"
+    },
+    {
+      "filename": "microsoft-cyberstrikeai-linux-intrusions-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/microsoft-cyberstrikeai-linux-intrusions-card-web-v1.webp",
+      "bytes": 347010,
+      "width": 800,
+      "height": 450,
+      "sha256": "29971870d01b42de306b45893052e5fbde9ae5665a9bc0493c034dbfc83a5937"
+    },
+    {
+      "filename": "microsoft-cyberstrikeai-linux-intrusions-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/microsoft-cyberstrikeai-linux-intrusions-infographic-web-v1.webp",
+      "bytes": 1598574,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "2173341960b6fbf9a1c1fc97bd8598cf1dc1afd30c1772e371f71cd0efbda166"
+    },
+    {
+      "filename": "microsoft-cyberstrikeai-linux-intrusions-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/microsoft-cyberstrikeai-linux-intrusions-og-web-v1.jpg",
+      "bytes": 301317,
+      "width": 1200,
+      "height": 630,
+      "sha256": "b068c833d97a303ae8e92448e8176456d7f41a9da374d82428c19273a0d44ce2"
+    },
+    {
+      "filename": "rimac-ecoblox-integrated-modular-data-center-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/rimac-ecoblox-integrated-modular-data-center-card-web-v1.webp",
+      "bytes": 391320,
+      "width": 800,
+      "height": 450,
+      "sha256": "d937b5db4a283cc82a91a8b2878f16c85bd92674b23f8e9f3ea80d2b0c45704a"
+    },
+    {
+      "filename": "rimac-ecoblox-integrated-modular-data-center-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/rimac-ecoblox-integrated-modular-data-center-infographic-web-v1.webp",
+      "bytes": 1449642,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "bc4756ff282904f4b5249ad86204b327d40a46956a6b288222909974aa811bc4"
+    },
+    {
+      "filename": "rimac-ecoblox-integrated-modular-data-center-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/rimac-ecoblox-integrated-modular-data-center-og-web-v1.jpg",
+      "bytes": 407019,
+      "width": 1200,
+      "height": 630,
+      "sha256": "88c86eae9fd025b5cacd0290806655a5fe2a36d03506514f774673bdc31897df"
+    },
+    {
+      "filename": "usc-vr-training-teleoperated-construction-card-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/usc-vr-training-teleoperated-construction-card-web-v1.webp",
+      "bytes": 359276,
+      "width": 800,
+      "height": 450,
+      "sha256": "61ce0395e4ab1c129630e05e90b4d0059c1ad0a69ee9796afa7f5091c018a2f3"
+    },
+    {
+      "filename": "usc-vr-training-teleoperated-construction-infographic-web-v1.webp",
+      "url": "https://media.techmindhub.cc/posts/usc-vr-training-teleoperated-construction-infographic-web-v1.webp",
+      "bytes": 1665844,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "f3830e22c9e2296dca2eea78cba5397e2a9511936416e3296e55b784fa9e5cad"
+    },
+    {
+      "filename": "usc-vr-training-teleoperated-construction-og-web-v1.jpg",
+      "url": "https://media.techmindhub.cc/posts/usc-vr-training-teleoperated-construction-og-web-v1.jpg",
+      "bytes": 291862,
+      "width": 1200,
+      "height": 630,
+      "sha256": "5afc917be90e78e182fd98509ddec86a7d8981e4502b29f510ead26d495c7fee"
+    }
+  ]
+}
