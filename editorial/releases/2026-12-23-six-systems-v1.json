@@ -1,0 +1,241 @@
+{
+  "date": "2026-12-23",
+  "generator": "Built-in image generator",
+  "encoding": "Sharp lossless WebP effort 6. RGBA equality verified against resized card and native infographic. JPEG center crop quality 95 4:4:4.",
+  "files": [
+    {
+      "name": "cloudflare-global-counter-lag-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1822910,
+      "sha256": "5044f0a0d568be7b35171460b008b5a7d331185ebe29c140a4936f44ede8c192"
+    },
+    {
+      "name": "cloudflare-global-counter-lag-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 2076399,
+      "sha256": "c85d29148a822c6ddbe2be1c6bdf2e034518509bd85f67b38be59bacc5b4a6e2"
+    },
+    {
+      "name": "cloudflare-global-counter-lag-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 337078,
+      "sha256": "d87b92a5abb72b5b50ccdf9585081cd9e5c08e09ebd3fd272bba7552db46c913",
+      "url": "https://media.techmindhub.cc/posts/cloudflare-global-counter-lag-card-web-v1.webp"
+    },
+    {
+      "name": "cloudflare-global-counter-lag-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1517740,
+      "sha256": "ac651385ca4c76132bdbf6a6d98a0d600304ead27cf13d7856fb57730e7ba3ba",
+      "url": "https://media.techmindhub.cc/posts/cloudflare-global-counter-lag-infographic-web-v1.webp"
+    },
+    {
+      "name": "cloudflare-global-counter-lag-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 264724,
+      "sha256": "54c7e90b590a651f42c41e1e6868aa5480ad01a83725426b701057709e6ac834",
+      "url": "https://media.techmindhub.cc/posts/cloudflare-global-counter-lag-og-web-v1.jpg"
+    },
+    {
+      "name": "cloud-sql-mysql-replica-readiness-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1027656,
+      "sha256": "57f71d183240b7e0122d11a8d4c13a377d4dee431a3bc525fbe956db031a8c0d"
+    },
+    {
+      "name": "cloud-sql-mysql-replica-readiness-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1162701,
+      "sha256": "9c5ebb1f2d7e2f481a7a9656140970efb2196f2ce4881024e9de7583fd95efc2"
+    },
+    {
+      "name": "cloud-sql-mysql-replica-readiness-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 178270,
+      "sha256": "16efd38ba86b97234834f65f3a9f839fa5bdec9ee4ec0b63acae0dfe26dfa1e8",
+      "url": "https://media.techmindhub.cc/posts/cloud-sql-mysql-replica-readiness-card-web-v1.webp"
+    },
+    {
+      "name": "cloud-sql-mysql-replica-readiness-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 783696,
+      "sha256": "ff9957396f02145678bb47d665c3d56a2c41f4921b549ea40871c0b6f7c994e6",
+      "url": "https://media.techmindhub.cc/posts/cloud-sql-mysql-replica-readiness-infographic-web-v1.webp"
+    },
+    {
+      "name": "cloud-sql-mysql-replica-readiness-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 127840,
+      "sha256": "b01a14e4e35d9decf854e0a7b160e21ae514080d7e4bf61b9164e0b80610410d",
+      "url": "https://media.techmindhub.cc/posts/cloud-sql-mysql-replica-readiness-og-web-v1.jpg"
+    },
+    {
+      "name": "ncc-ipv6-import-filters-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1677180,
+      "sha256": "022e2f40c65f35d7561b8d48907fb70ef8e69ed4fa086bf39cf86e07581ccc62"
+    },
+    {
+      "name": "ncc-ipv6-import-filters-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1586146,
+      "sha256": "245ea9c795786f28b8852b416dd38c58628b0b03d204ec48378a3bad040e73fe"
+    },
+    {
+      "name": "ncc-ipv6-import-filters-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 257612,
+      "sha256": "aaebf7c529853d4c8bfb3d1ec676f92472425029e83e7993a0017070187fa325",
+      "url": "https://media.techmindhub.cc/posts/ncc-ipv6-import-filters-card-web-v1.webp"
+    },
+    {
+      "name": "ncc-ipv6-import-filters-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1083088,
+      "sha256": "4cac3245ff01a489a8e686addd9dee17a55184d69ed9e7c361a57d6e5839354a",
+      "url": "https://media.techmindhub.cc/posts/ncc-ipv6-import-filters-infographic-web-v1.webp"
+    },
+    {
+      "name": "ncc-ipv6-import-filters-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 204702,
+      "sha256": "d2905317fab8453d4efb226a46f1081e9574661bcfe7e3f8cb5725d533c5c2ae",
+      "url": "https://media.techmindhub.cc/posts/ncc-ipv6-import-filters-og-web-v1.jpg"
+    },
+    {
+      "name": "firehose-snowflake-exit-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1691413,
+      "sha256": "438e5680973ddfeee0ea3836dd5d7c3056ac48c94217b0cc74c84c795efb09ab"
+    },
+    {
+      "name": "firehose-snowflake-exit-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 2997142,
+      "sha256": "5b9c52fc9b4c5b582736d610ca460772af074edc105235614d2507b3c8c6db03"
+    },
+    {
+      "name": "firehose-snowflake-exit-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 331802,
+      "sha256": "b77e26851b49afa1d390b38e0219a8530d2a89718e07560005fe3003f1a02b9c",
+      "url": "https://media.techmindhub.cc/posts/firehose-snowflake-exit-card-web-v1.webp"
+    },
+    {
+      "name": "firehose-snowflake-exit-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1911492,
+      "sha256": "ba3ba74e37758894660dd47c3f53640c2dab7c2ba60bdb5624fa27364b33344e",
+      "url": "https://media.techmindhub.cc/posts/firehose-snowflake-exit-infographic-web-v1.webp"
+    },
+    {
+      "name": "firehose-snowflake-exit-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 257645,
+      "sha256": "64ed6053e446e50447d7344ad1a137fc0b531a12af9ad081457bfc28c4798dfd",
+      "url": "https://media.techmindhub.cc/posts/firehose-snowflake-exit-og-web-v1.jpg"
+    },
+    {
+      "name": "kubectl-kuberc-client-defaults-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1698933,
+      "sha256": "fc4d6af62b8cd2831066bf887ca6faedc74f8ff2b9a9c330a8762b56a427bba2"
+    },
+    {
+      "name": "kubectl-kuberc-client-defaults-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1676902,
+      "sha256": "1db0f344e719f1d25f60801647792854ec1e30f64abc588cfa1e10ce5e5c7539"
+    },
+    {
+      "name": "kubectl-kuberc-client-defaults-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 298310,
+      "sha256": "2aae1dac386493ecfb7b55e11d96325cacc19db204a5cec0137923aecbd867cb",
+      "url": "https://media.techmindhub.cc/posts/kubectl-kuberc-client-defaults-card-web-v1.webp"
+    },
+    {
+      "name": "kubectl-kuberc-client-defaults-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1134376,
+      "sha256": "371731e65c9afb5b2b411232ae088311cb07a3af7cdb416e2b1397159afff815",
+      "url": "https://media.techmindhub.cc/posts/kubectl-kuberc-client-defaults-infographic-web-v1.webp"
+    },
+    {
+      "name": "kubectl-kuberc-client-defaults-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 219411,
+      "sha256": "c7fe636535ef041b2d6fbc7db972fd8e3fe7fc7f0e349b0fc6834f8a59594999",
+      "url": "https://media.techmindhub.cc/posts/kubectl-kuberc-client-defaults-og-web-v1.jpg"
+    },
+    {
+      "name": "bigquery-pipeline-lineage-cover.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1998453,
+      "sha256": "8191be2b87c8d7f4fd00176d16dc996dff637ed4755a970246b1a2db1527d79b"
+    },
+    {
+      "name": "bigquery-pipeline-lineage-infographic.png",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1794663,
+      "sha256": "3437d67735b097030788c38104c8c54b8cc88962925482ed91cc644edb22b639"
+    },
+    {
+      "name": "bigquery-pipeline-lineage-card-web-v1.webp",
+      "width": 800,
+      "height": 450,
+      "bytes": 328900,
+      "sha256": "93d68490c1f169d6856871d84ec1445e54c09b3f23c02a61c1f83aaf03ed0d1b",
+      "url": "https://media.techmindhub.cc/posts/bigquery-pipeline-lineage-card-web-v1.webp"
+    },
+    {
+      "name": "bigquery-pipeline-lineage-infographic-web-v1.webp",
+      "width": 1122,
+      "height": 1402,
+      "bytes": 1194242,
+      "sha256": "1d09a35d37a2547fe4812bc9418ea9ba87db4b40beba02142012660701ce8874",
+      "url": "https://media.techmindhub.cc/posts/bigquery-pipeline-lineage-infographic-web-v1.webp"
+    },
+    {
+      "name": "bigquery-pipeline-lineage-og-web-v1.jpg",
+      "width": 1200,
+      "height": 630,
+      "chromaSubsampling": "4:4:4",
+      "bytes": 256243,
+      "sha256": "118eb179beef3626e2617d9cb64d67250fee6d7927bb94a63216c08b5e701c35",
+      "url": "https://media.techmindhub.cc/posts/bigquery-pipeline-lineage-og-web-v1.jpg"
+    }
+  ]
+}
